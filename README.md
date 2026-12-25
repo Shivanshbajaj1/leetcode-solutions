@@ -91,6 +91,7 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0238-product-of-array-except-self](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
 |  |
 | ------- |
@@ -99,4 +100,8 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
