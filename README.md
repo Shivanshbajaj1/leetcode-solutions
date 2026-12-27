@@ -104,4 +104,16 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+## Two Pointers
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0392-is-subsequence) |
+## String
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0392-is-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
