@@ -115,5 +115,14 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0392-is-subsequence) |
+## Math
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
