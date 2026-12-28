@@ -107,10 +107,12 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0392-is-subsequence) |
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
