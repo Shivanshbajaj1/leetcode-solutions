@@ -93,6 +93,7 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 | [0128-longest-consecutive-sequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
+| [0724-find-pivot-index](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0724-find-pivot-index) |
 ## Hash Table
 |  |
 | ------- |
@@ -105,6 +106,7 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0724-find-pivot-index](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0724-find-pivot-index) |
 ## Two Pointers
 |  |
 | ------- |
