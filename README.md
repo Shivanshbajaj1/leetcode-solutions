@@ -90,6 +90,7 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0128-longest-consecutive-sequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
@@ -110,6 +111,7 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0344-reverse-string](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0392-is-subsequence) |
 ## String
@@ -130,4 +132,8 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0070-climbing-stairs) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
