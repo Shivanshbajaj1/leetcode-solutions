@@ -93,12 +93,14 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 | [0011-container-with-most-water](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0128-longest-consecutive-sequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0238-product-of-array-except-self](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0724-find-pivot-index) |
 ## Hash Table
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0268-missing-number](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0268-missing-number) |
 ## Union-Find
 |  |
 | ------- |
@@ -128,6 +130,7 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0268-missing-number](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0268-missing-number) |
 ## Memoization
 |  |
 | ------- |
@@ -136,4 +139,16 @@ To move root-level or misplaced problem folders into their mapped topic folders,
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Shivanshbajaj1/leetcode-solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
